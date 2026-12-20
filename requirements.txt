@@ -1,9 +1,11 @@
-flask
+Flask
 flask-cors
-pillow
+Pillow
 pandas
+numpy
 openpyxl
 reportlab
 PyPDF2
 requests
-qrcode[pil]
+qrcode
+gunicorn
