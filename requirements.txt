@@ -1,0 +1,9 @@
+flask
+flask-cors
+pillow
+pandas
+openpyxl
+reportlab
+PyPDF2
+requests
+qrcode[pil]
